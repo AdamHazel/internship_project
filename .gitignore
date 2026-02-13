@@ -1,0 +1,105 @@
+##################################
+# ASP.NET / VISUAL STUDIO / RIDER
+##################################
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+logs/
+*.log
+
+# VS working files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+.ReSharper*/
+*_ReSharper.*/
+*.DotSettings.user
+.reSharper/
+jetbrains/
+
+# NuGet
+*.nupkg
+packages/
+!packages/build/
+.nuget/packages/
+
+# Test results / coverage
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+.coverage/
+.coverlet/
+BenchmarkDotNet.Artifacts/
+
+# Publish & Artifacts
+[Bb]uild/
+[Pp]ublish/
+**/wwwroot/lib/
+*.publishsettings
+*.pubxml
+*.pubxml.user
+
+# ASP.NET Core config
+appsettings.*.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# EF Core / DBs
+Migrations/**/obj/
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# IIS / Hosting
+iisnode/
+web.config.backup
+app_offline.htm
+
+# Frontend / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+.pnpm-debug.log*
+dist/
+build/
+.eslintcache
+.stylelintcache
+.cache/
+.vite/
+.svelte-kit/
+.next/
+out/
+
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+**/*.swp
+*.swp
+
+# Static site tools
+wwwroot/dist/
+
+# Others
+secrets
